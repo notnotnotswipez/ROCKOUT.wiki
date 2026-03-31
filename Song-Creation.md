@@ -57,7 +57,10 @@ Make sure you have imported the RockOutPackage unitypackage.
 ### Into your Unity project
 ### Go into the ROCK OUT folder you should have in the root of your assets folder.
 ### Go to ROCK OUT > Editor > MySong.prefab
-Drag out the prefab
+<img width="400" height="150" alt="mapperUI" src="https://github.com/notnotnotswipez/ROCKOUT/blob/1b47dcb813d55abec2373aca1e350ee80aa60ce9/assets/PrefabPreview.png" /> <br>
+### Drag out the prefab into your scene
+### Unpack the prefab completely
+<img width="700" height="450" alt="mapperUI" src="https://github.com/notnotnotswipez/ROCKOUT/blob/c20012200a61c036095559841901d4e65ec50720/assets/UnpackCompletely.png" /> <br>
 
 
 
